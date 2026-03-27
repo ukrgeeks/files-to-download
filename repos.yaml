@@ -1,0 +1,17 @@
+repos:
+- id: /.*/
+  branch: /.*/
+  plan_requirements: []
+  apply_requirements: []
+  import_requirements: []
+  workflow: default
+  allowed_overrides: [workflow]
+  allow_custom_workflows: true
+  pre_workflow_hooks:
+    - run: |
+        echo "generating atlantis.yaml"
+        /app/generate_atlantis_yaml.sh
+        cat atlantis.yaml
+      description: Generating atlantis.yaml
+      shell: bash
+      shellArgs: -cv
