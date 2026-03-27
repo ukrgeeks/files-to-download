@@ -10,7 +10,7 @@ repos:
   pre_workflow_hooks:
     - run: |
         echo "generating atlantis.yaml"
-        /app/generate_atlantis_yaml.sh
+        /plugins/generate_atlantis_yaml.sh
         cat atlantis.yaml
       description: Generating atlantis.yaml
       shell: bash
